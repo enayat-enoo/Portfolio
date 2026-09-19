@@ -177,7 +177,7 @@ export default function Home() {
               { label: "View Projects", href: "#projects", primary: false },
               {
                 label: "Download Resume",
-                href: "https://drive.google.com/file/d/1Nx_xw8lE__-qszxkLPbB8wFByESWiNVJ/view?usp=drive_link",
+                href: "https://drive.google.com/file/d/19yAEfldqczIZFwSgeOZxR0UOYHX79rUj/view?usp=sharing",
                 primary: false,
               },
             ].map((btn) => (
