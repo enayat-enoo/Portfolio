@@ -1,4 +1,5 @@
-import { education, stack } from "../data/content";
+
+import { stackRows, thesis } from "../data/content";
 
 export default function Stack() {
   return (
@@ -8,27 +9,46 @@ export default function Stack() {
 
         <div className="section-body">
           <dl className="stack-list">
-            {stack.map((s) => (
-              <div key={s.layer}>
-                <dt>{s.layer}</dt>
+            {stackRows.map((s) => (
+              <div key={s.id}>
+                <dt>{s.domain}</dt>
                 <dd>{s.items}</dd>
               </div>
             ))}
           </dl>
 
           <h3 className="subhead">Education</h3>
+
           <ul className="edu">
-            {education.map((e) => (
-              <li key={e.degree}>
-                <div>
-                  <p className="edu-degree">{e.degree}</p>
-                  <p className="edu-school">{e.school}</p>
-                </div>
-                <p className="edu-meta">
-                  {e.years}. {e.score}.
+            <li>
+              <div>
+                <p className="edu-degree">
+                  {thesis.programme}
                 </p>
-              </li>
-            ))}
+                <p className="edu-school">
+                  {thesis.school}
+                </p>
+              </div>
+
+              <p className="edu-meta">
+                {thesis.years}. {thesis.cgpa}.
+              </p>
+            </li>
+
+            <li>
+              <div>
+                <p className="edu-degree">
+                  {thesis.prior.degree}
+                </p>
+                <p className="edu-school">
+                  {thesis.prior.school}
+                </p>
+              </div>
+
+              <p className="edu-meta">
+                {thesis.prior.years}. {thesis.prior.cgpa}.
+              </p>
+            </li>
           </ul>
         </div>
       </div>
