@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4F3EE" />
+    <script>
+      (function () {
+        var t;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "dark" && t !== "light") {
+          t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <title>Md Enayat Ansari | Full Stack Engineer</title>
+    <meta
+      name="description"
+      content="Full stack engineer on VLIV HRMS at Venturesathi. Cut a frontend bundle from 58 MB to 1.4 MB. React, Node.js, PostgreSQL, AWS, RAG."
+    />
+    <script type="module" crossorigin src="/assets/index-BsDyNVqu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-FbTVIsgP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

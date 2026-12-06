@@ -9,7 +9,6 @@ export const profile = {
   email: "enayatansari33@gmail.com",
   phone: "+91 9074932835",
   phoneHref: "tel:+919074932835",
-  location: "Rourkela, Odisha",
   domain: "enayat.in",
   github: "https://github.com/enayat-enoo",
   githubLabel: "github.com/enayat-enoo",
